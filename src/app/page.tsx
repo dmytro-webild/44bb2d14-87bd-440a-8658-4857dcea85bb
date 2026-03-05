@@ -179,8 +179,8 @@ export default function LandingPage() {
           title="Ready to Start Shopping?"
           description="Join thousands of satisfied customers who trust us for quality products and exceptional service. Visit us today or sign up online to get started with exclusive member benefits."
           buttons={[
-            { text: "Visit Our Store", href: "#" },
-            { text: "Shop Online", href: "#" }
+            { text: "Shop Online Now", href: "#" },
+            { text: "Download App", href: "#" }
           ]}
           background={{ variant: "plain" }}
           useInvertedBackground={false}
